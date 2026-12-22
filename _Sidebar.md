@@ -5,6 +5,7 @@
 - [Game files](Game-files)
 - [Settings and presets](Settings-and-presets)
 - [Network games](Multiplayer)
+- [Playing on Warpzone](Warpzone)
 - [Controls](Controls)
 - [Troubleshooting](Troubleshooting)
 - [Privacy](Privacy)

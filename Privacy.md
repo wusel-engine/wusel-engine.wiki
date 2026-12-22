@@ -35,7 +35,8 @@ to the engine's own part before the report leaves.
 The reports go to a public message channel on ntfy.sh, from where the
 project collects them into [issues labelled
 `crash`](https://github.com/wusel-engine/wusel-engine/issues?q=label%3Acrash) —
-so anybody can read them, which is why they hold nothing personal.
+so anybody can read them, which is why they hold nothing personal. The
+Warpzone build sends them to Warpzone instead (see [Warpzone](Warpzone)).
 
 ## Network games
 
