@@ -1,16 +1,19 @@
 # Wusel Engine
 
-Wusel Engine plays **The Settlers IV** with the files of your own copy of
-the game — on Windows, Linux, macOS, Android and handhelds.
+Wusel Engine plays **The Settlers I to IV** with the files of your own copies
+of the games, and the free **Widelands** — on Windows, Linux, macOS, Android
+and handhelds.
 
 **New here?**
 
 1. [Install Wusel Engine](Installing) on your system.
-2. [Give it your game files](Game-files) (History Edition or Gold Edition).
+2. [Give it your game files](Game-files) (Ubisoft's History Editions or the
+   editions from GOG).
 3. Play! Have a look at the [settings and presets](Settings-and-presets).
 
 **More**
 
+- [The games](The-games): what each of them can do already, and how to mix them
 - [Network games](Multiplayer): local network, direct address, port forwarding
 - [Controls](Controls): mouse and keyboard, controllers, touch, Steam Deck
 - [Troubleshooting](Troubleshooting)

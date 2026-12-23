@@ -1,8 +1,8 @@
 # Settings and presets
 
-Wusel Engine plays the original game — and can do more. **Everything the
+Wusel Engine plays the original games — and can do more. **Everything the
 original could not do is a setting of its own**, and three presets choose
-them for you. Open **Options → Engine settings…**.
+them for you. Open **Options**.
 
 ## Presets
 
@@ -38,6 +38,19 @@ change it, right-click (or ←) to step back.
 The original game's own options (scrolling at the window's edge, autosave,
 videos, messages, tooltips, …) stay where they always were, on the original
 options pages.
+
+## Numbers
+
+**Options → All numbers** changes the numbers of a preset: what buildings cost,
+how long work takes, health and damage of soldiers, and more, for each game.
+Numbers that differ from the original are marked.
+
+## Sharing
+
+A preset can be copied as a short text (it begins with `WuselPreset1-`) and
+sent to friends with *Share as text*; *Paste a text* on the **Presets** page adds it. Generated maps
+(`WuselMap1-…`) and computer players (`WuselAi1-…`) can be shared the same
+way.
 
 ## Network games
 

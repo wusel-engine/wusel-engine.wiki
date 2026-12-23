@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installing](Installing)
 - [Game files](Game-files)
+- [The games](The-games)
 - [Settings and presets](Settings-and-presets)
 - [Network games](Multiplayer)
 - [Playing on Warpzone](Warpzone)
