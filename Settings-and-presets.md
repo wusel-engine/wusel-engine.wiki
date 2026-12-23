@@ -28,9 +28,15 @@ change it, right-click (or ←) to step back.
   controllers, automatic updates, "what's new" after an update, crash
   reports (see [Privacy](Privacy)).
 - **Display** — a window of any size; the full-screen key (F11, or a
-  controller's Back button).
-- **Interface** — the touch buttons on phones and tablets; replays (recording
-  every game, the Replays button in the main menu).
+  controller's Back button); **free zoom** (small steps, and out until a
+  small map is seen as a whole); in Settlers II, whose buildings, settlers,
+  goods, nature and ground you see.
+- **Interface** — the look of the **main menu** (Storybook, Living map, Toy
+  box, or the original one of Settlers IV, which only starts Settlers IV) and
+  whether computer players play behind it; the touch buttons on phones and tablets; replays (recording
+  every game, the Replays button in the main menu); **places for buildings**
+  (Settlers I, II, Widelands: signs on the map show which building fits
+  where: never, with touch, or always).
 - **Multiplayer** — split screen (2–4 players on one screen); shared tribes
   (several players run one settlement) and co-op campaigns in network games.
 - **Advanced** — a frame-time log for performance reports.

@@ -40,5 +40,9 @@ drives its own view.
 | Drag | scroll the map |
 | Pinch | zoom |
 
-The buttons at the top right switch between scrolling and selecting and
-reset the zoom. The Back button is Esc.
+In Settlers IV the buttons at the top right switch between scrolling and
+selecting and reset the zoom. In Settlers I and II signs on the map show
+which building fits where. The Back button is Esc.
+
+Saving suggests a name (the map and the date); tap the name to type another
+one.
