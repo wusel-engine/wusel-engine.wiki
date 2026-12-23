@@ -47,10 +47,10 @@ Numbers that differ from the original are marked.
 
 ## Sharing
 
-A preset can be copied as a short text (it begins with `WuselPreset1-`) and
+A preset can be copied as a short text (it begins with `WuselPreset`) and
 sent to friends with *Share as text*; *Paste a text* on the **Presets** page adds it. Generated maps
-(`WuselMap1-…`) and computer players (`WuselAi1-…`) can be shared the same
-way.
+(`WuselMap…`) and computer players (`WuselAi…`) can be shared the same
+way. Texts from older versions stay valid.
 
 ## Network games
 
