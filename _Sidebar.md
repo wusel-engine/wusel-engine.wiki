@@ -4,6 +4,7 @@
 - [Installing](Installing)
 - [Game files](Game-files)
 - [The games](The-games)
+- [Maps](Maps)
 - [Settings and presets](Settings-and-presets)
 - [Network games](Multiplayer)
 - [Playing on Warpzone](Warpzone)

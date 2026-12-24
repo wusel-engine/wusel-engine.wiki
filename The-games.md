@@ -53,6 +53,11 @@ The setup of a free game has options for the start positions:
 There is a time limit, a smallest distance between settlements, and the places
 of the other teams can be hidden while choosing.
 
+## As many players as you like
+
+No game has a limit of 8 or 20 players any more. A map with too few places can
+be [repeated side by side](Maps): 2 × 2 copies of a map for 4 have room for 16.
+
 ## Computer players
 
 Every game has several to choose from. The ones that cheat say so in the
