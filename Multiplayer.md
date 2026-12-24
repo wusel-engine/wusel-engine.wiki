@@ -5,13 +5,26 @@ others join over the local network or by the host's address.
 
 ## On the local network
 
-1. The host: **Multiplayer → Host game**, choose a map. The lobby opens.
-2. The others: **Multiplayer**; the game appears in the list. Select it and
-   **Join**.
+1. The host: **Free play**, choose a map, and set **Open to** at the top to
+   **Local network**.
+2. The others: **Join others**; the match appears in the list. Select it and
+   join.
 3. Everybody picks a tribe (and the host the teams); the host starts.
 
-Everybody needs the same version of Wusel Engine (it updates itself; the
-list marks games of other versions).
+## Different releases
+
+You don't need the same release to play together, only the same **rules**: a
+release that changes menus or pictures still plays with older ones. Each
+game has its own number for its rules (it stands on the page *Thanks*), so a
+change in The Settlers III doesn't matter to a match of The Settlers IV.
+
+If the rules differ, the list says which release the match needs, and one press
+fetches that release from GitHub, starts it and joins. It is put beside yours; your
+settings and savegames stay as they are, and when you close it, yours comes back.
+The same goes for old replays. On Android, and where a launcher keeps the game
+up to date, you are told who has to update instead.
+
+Release 0.5.1209 and older ones only play with exactly the same release.
 
 ## Over the internet (direct address)
 
@@ -22,8 +35,8 @@ the lobby shows):
    ("port forwarding", see your router's manual). A firewall on the host
    must allow the game too.
 2. Find the host's public address, for example on a "what is my IP" page.
-3. The others type that address under **Multiplayer** (`203.0.113.5`, or
-   `203.0.113.5:47626` for another port) and **Join**.
+3. The others type that address under **Join others** (`203.0.113.5`, or
+   `203.0.113.5:47626` for another port).
 
 A VPN for games (ZeroTier, Tailscale, …) works as well: then it is like a
 local network and needs no port forwarding.
