@@ -33,6 +33,10 @@ change it, right-click (or ←) to step back.
   every game, the Replays button in the main menu).
 - **Multiplayer** — split screen (2–4 players on one screen); shared tribes
   (several players run one settlement) and co-op campaigns in network games.
+- **Gameplay** — rules that differ from the original, among them **Pace and rules**
+  (Settlers II as in the original, or slower as in Return to the Roots), the
+  balancing of **monoSettlers** for Settlers III, **More tribes** and **Play the
+  Dark Tribe** (see [The games](The-games#mixing)).
 - **Advanced** — a frame-time log for performance reports.
 
 The original game's own options (scrolling at the window's edge, autosave,

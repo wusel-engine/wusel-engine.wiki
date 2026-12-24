@@ -15,6 +15,21 @@ The original controls, plus:
 | F11 | full screen on/off |
 | Esc | cancel, back |
 
+### The Settlers IV
+
+| Key | |
+|---|---|
+| Right click | sends units, casts a spell, ends placing, closes a building's panel |
+| Shift, Ctrl, Alt with a click or box | select more units, or only some kinds |
+| Q–T, A–F, Z–C | the pages of the side panel |
+| 0–9 / Ctrl+0–9 | select / set one of ten groups |
+| Space | go to the place of the last message |
+| H | go home |
+| F1, F6, F7 | the manual, the players, the clock |
+
+With the option *Scroll with W, A, S and D* (on in Recommended) these four keys
+scroll the map and do not open pages.
+
 ## Controllers (also Steam Deck)
 
 | | |

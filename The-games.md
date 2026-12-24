@@ -8,19 +8,48 @@ to the original.
 |---|---|---|
 | **The Settlers IV** | everything: all tribes, campaigns, add-ons, free and network games, map scripts, map editor, map generator | |
 | **The Settlers II** | free games, the campaigns, war, seafaring, trade, many of the additions known from Return to the Roots, map editor, map generator | |
-| **The Settlers III** | free games and missions, all four tribes, magic, ships, machines of war, map editor | some details differ from the original |
+| **The Settlers III** | free games and missions, all four tribes and those of Settlers IV, magic, ships, machines of war, map editor | some details differ from the original |
 | **The Settlers** | every world by its number, the missions, the training games | map editor, mixing with Settlers II |
 | **Widelands** | free games with all five tribes, a computer player | ships, campaigns, add-ons |
 
 ## Mixing
 
-- **Settlers II with the buildings and settlers of Settlers IV**: options
-  *Pictures of buildings, settlers, goods, nature* and *the ground*. You need
-  the files of both games.
-- **Settlers II against Settlers IV on one map**: choose a map of Settlers IV
-  and give the players tribes of either game. Each tribe keeps its own
-  economy, rules and interface. This is new and experimental: soldiers of
-  the two games fight, but the balance is not settled.
+You need the files of every game that takes part.
+
+- **Tribes of Settlers II, III and IV on one map**: choose a map of Settlers III
+  or IV and give the players tribes of any of the three. Each tribe keeps its own
+  economy, rules and interface. The balance between the games is young; the
+  numbers can be changed (see [Settings and presets](Settings-and-presets#numbers)).
+- **Tribes of Settlers IV as tribes of Settlers III**: the Vikings, Mayans, Trojans
+  and Romans live by the rules of III, with their own buildings, drink, special
+  fighter, war machine and miracles. Option *More tribes*, on in Recommended.
+- **One game with the pictures of another**: Settlers II or III with the
+  buildings, settlers, goods and land of Settlers IV, or Settlers IV with the tribes
+  of III. Options in **Display**; they change nothing but the picture.
+
+Where a game never had a building that such a mix needs, we have drawn one.
+
+## The Dark Tribe
+
+In Settlers IV the Dark Tribe can be chosen in free play and online (option *Play
+the Dark Tribe*, on in Recommended). It has no goods. Its mushroom farms on
+dark land bring mana, mana pays for buildings and soldiers, the dark gardener
+spreads the dark land, and defeated enemies become slaves. Computer players can
+play it, too.
+
+## Where you begin
+
+The setup of a free game has options for the start positions:
+
+- **As on the map**, as always.
+- **Anywhere**: the host clicks the places on the picture of the map. With
+  *Choose on the land* everybody sees the empty land first, points at a
+  place and says when they are ready.
+- **Team areas**: the host draws a rectangle for each team, and everybody begins
+  somewhere inside the one of their team.
+
+There is a time limit, a smallest distance between settlements, and the places
+of the other teams can be hidden while choosing.
 
 ## Computer players
 
