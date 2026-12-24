@@ -20,9 +20,11 @@ You need the files of every game that takes part.
   or IV and give the players tribes of any of the three. Each tribe keeps its own
   economy, rules and interface. The balance between the games is young; the
   numbers can be changed (see [Settings and presets](Settings-and-presets#numbers)).
-- **Tribes of Settlers IV as tribes of Settlers III**: the Vikings, Mayans, Trojans
-  and Romans live by the rules of III, with their own buildings, drink, special
-  fighter, war machine and miracles. Option *More tribes*, on in Recommended.
+- **Tribes of one game as tribes of the other**: the Vikings, Mayans, Trojans and
+  Romans of IV can be chosen in Settlers III, the Egyptians, Asians, Amazons and
+  Romans of III in Settlers IV. They live by the rules of the game they are guests in,
+  with their own buildings, prices, drink, special fighter, war machine and spells.
+  Option *More tribes*, on in Recommended.
 - **One game with the pictures of another**: Settlers II or III with the
   buildings, settlers, goods and land of Settlers IV, or Settlers IV with the tribes
   of III. Options in **Display**; they change nothing but the picture.
