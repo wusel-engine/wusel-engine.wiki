@@ -37,7 +37,7 @@ change it, right-click (or ←) to step back.
   every game, the Replays button in the main menu); **places for buildings**
   (Settlers I, II, Widelands: signs on the map show which building fits
   where: never, with touch, or always).
-- **Multiplayer** — split screen (2–4 players on one screen); shared tribes
+- **Multiplayer** — split screen (up to twelve players on one screen); shared tribes
   (several players run one settlement) and co-op campaigns in network games.
 - **Gameplay** — rules that differ from the original, among them **Pace and rules**
   (Settlers II as in the original, or slower as in Return to the Roots), the

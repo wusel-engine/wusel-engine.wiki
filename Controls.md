@@ -42,8 +42,9 @@ scroll the map and do not open pages.
 | Start | Esc |
 | Back / View | full screen on/off |
 
-Split screen: in a free game's setup, choose 2–4 views; each controller
-drives its own view.
+Split screen: up to twelve people can play at one screen. On the page of a
+free game press a button on a controller (or another mouse) to join; each one
+drives its own view. The original menu of Settlers IV offers 2–4 views.
 
 ## Touch (Android, touch screens)
 
