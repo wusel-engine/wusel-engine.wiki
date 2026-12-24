@@ -33,9 +33,11 @@ You need the files of every game that takes part.
   Romans of III in Settlers IV. They live by the rules of the game they are guests in,
   with their own buildings, prices, drink, special fighter, war machine and spells.
   Option *More tribes*, on in Recommended.
-- **One game with the pictures of another**: Settlers II or III with the
-  buildings, settlers, goods and land of Settlers IV, or Settlers IV with the tribes
-  of III. Options in **Display**; they change nothing but the picture.
+- **One game with the pictures of another**: Settlers I with those of II, III or
+  IV, Settlers II with those of III or IV, Settlers III with those of IV, or
+  Settlers IV with the tribes of III. In Settlers II you also choose which people
+  of the other game yours looks like. Options in **Display**; they change nothing
+  but the picture. F7 (Shift+F7 in Settlers IV) switches during a match.
 
 Where a game never had a building that such a mix needs, we have drawn one.
 

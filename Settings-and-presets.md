@@ -31,9 +31,9 @@ change it, right-click (or ←) to step back.
   controller's Back button); **free zoom** (small steps, and out until a
   small map is seen as a whole); in Settlers II, whose buildings, settlers,
   goods, nature and ground you see.
-- **Interface** — the look of the **main menu** (Storybook, Living map, Toy
-  box, or the original one of Settlers IV, which only starts Settlers IV) and
-  whether computer players play behind it; the touch buttons on phones and tablets; replays (recording
+- **Interface** — the look of the **main menu** (Village, Storybook, Living
+  map, Toy box, or the original one of Settlers IV, which only starts Settlers
+  IV), whether computer players play behind it, and the time of day in it; the touch buttons on phones and tablets; replays (recording
   every game, the Replays button in the main menu); **places for buildings**
   (Settlers I, II, Widelands: signs on the map show which building fits
   where: never, with touch, or always).
