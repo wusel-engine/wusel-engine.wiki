@@ -45,6 +45,10 @@ macOS support is new: please [report](Reporting-bugs) what does not work.
    allow it for this once.
 2. Copy your game files to the device, see [Game files](Game-files).
 
+**Versions before 0.5** download updates but cannot install them. Install 0.5 or
+newer once by hand as above (your savegames and settings stay); after that the
+app updates itself.
+
 Android 8 or newer, 64-bit (almost every device from the last years), with
 Vulkan.
 
