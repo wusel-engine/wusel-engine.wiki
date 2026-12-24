@@ -33,6 +33,11 @@ You need the files of every game that takes part.
   Romans of III in Settlers IV. They live by the rules of the game they are guests in,
   with their own buildings, prices, drink, special fighter, war machine and spells.
   Option *More tribes*, on in Recommended.
+- **The tribes of Widelands on maps of The Settlers II** and of Return to the
+  Roots: choose *Whose tribes* before the match. With the graphics of Settlers II
+  the land looks as its maker saw it, and the buildings are those of Settlers II
+  or our own. The option *More stone in the mountains* adds marble and diamonds where a map
+  has too little.
 - **One game with the pictures of another**: Settlers I with those of II, III or
   IV, Settlers II with those of III or IV, Settlers III with those of IV, or
   Settlers IV with the tribes of III. In Settlers II you also choose which people

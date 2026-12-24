@@ -44,11 +44,55 @@ change it, right-click (or ←) to step back.
   (Settlers II as in the original, or slower as in Return to the Roots), the
   balancing of **monoSettlers** for Settlers III, **More tribes** and **Play the
   Dark Tribe** (see [The games](The-games#mixing)).
-- **Advanced** — a frame-time log for performance reports.
+- **Advanced** — for performance reports and for looking for faults: a
+  frame-time log, the debug view, and the interface without the world (see
+  [Troubleshooting](Troubleshooting)).
 
 The original game's own options (scrolling at the window's edge, autosave,
 videos, messages, tooltips, …) stay where they always were, on the original
 options pages.
+
+## At a glance
+
+These settings tell you in The Settlers III and IV what you would otherwise
+have to look up in the menus. They only show something; none changes the rules,
+except that signs which stay are a rule of the game.
+
+| Setting | What it shows | On in |
+|---|---|---|
+| **Counters in the corner** | a bar in the upper right corner: idle settlers, stocks of your choice and the time of the match | none: switch it on |
+| **Signs over houses** | which of your houses stand still, and why, and towers without soldiers; or only what needs you | Recommended (*What needs you*) |
+| **Rings around spells, towers and soldiers** | what a spell reaches and how near the priest has to go for it, how far the bowmen of a selected tower shoot, the land a new tower takes; if you like, also how far the selected bowmen, war machines and warships shoot | Recommended (*Spells and towers*) |
+| **Attacks on the small map** | red rings where you are attacked, for half a minute | Vanilla+, Recommended |
+| **Soldiers by rank** (III) | click the strength on the page about soldiers: how many of each arm and rank, what a hit of theirs does abroad, their health | Vanilla+, Recommended |
+| **Signs of geologists stay** | the signs on the mountains stay until somebody builds there | Recommended |
+| **Colours of building places** | the dots where a building fits, in clearer colours, or for people who do not see all colours | none |
+
+With signs or rings switched on, **Ctrl+K** shows all of them at once: every
+reason over every house, and what all towers in view can hit, also those of
+enemies you can see. The same key hides them again.
+
+*Target stocks* (Economy, III and IV, off in all presets) is a rule of the game:
+you set how much of a good shall lie in stock, and a workshop that makes only
+this good pauses while there is enough. Without a number nothing changes.
+
+## Production chains
+
+The page **Production chains** shows every building of every tribe with its
+recipe, workers, costs and time, sorted by chains of goods. It opens from the
+main menu, and in a match from the game's menu, from the window of a building
+(which it then shows) or with **Shift+F1**. It counts with the numbers of your
+preset.
+
+## Cheats
+
+Whoever plays alone can use the cheats of the original games, as there: the
+words and keys are the same ones. In a network game they work only if the host
+has switched on **Cheats in network games** (under Gameplay); everybody sees
+that in the rules of the game. The same rule decides whether the [debug
+view](Troubleshooting) may show the other players there. A match in which
+somebody has switched cheats on, or has looked at others that way, counts for
+no achievement, no best time and no ladder.
 
 ## Numbers
 

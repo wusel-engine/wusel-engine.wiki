@@ -52,4 +52,4 @@ local network and needs no port forwarding.
 - **Saving**: every player keeps network saves (F5, and an autosave);
   any of them can host the save again and everybody gets their seat back.
 
-Chat: press **Enter** in the game.
+Chat: press **Enter** in the game, or **Shift+Enter** to write to your allies only.
