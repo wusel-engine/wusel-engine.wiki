@@ -6,10 +6,10 @@ to the original.
 
 | Game | What works | Not yet |
 |---|---|---|
-| **The Settlers IV** | everything: all tribes, campaigns, add-ons, free and network games, map scripts, map editor, random maps | |
+| **The Settlers** | every world by its number, the missions, the training games | map editor, mixing with Settlers II |
 | **The Settlers II** | free games, the campaigns, war, seafaring, trade, all additions known from Return to the Roots, map editor, random maps | |
 | **The Settlers III** | free games and missions, all four tribes and those of Settlers IV, magic, ships, machines of war, map editor, random maps | some details differ from the original |
-| **The Settlers** | every world by its number, the missions, the training games | map editor, mixing with Settlers II |
+| **The Settlers IV** | everything: all tribes, campaigns, add-ons, free and network games, map scripts, map editor, random maps | |
 | **Widelands** | free games with all five tribes, tutorials, campaigns, ways to win, ships, ferries, expeditions, markets, sounds and music | naval battles; computer players do not build ships; Widelands' own add-ons |
 
 ## Random maps
@@ -41,6 +41,26 @@ You need the files of every game that takes part.
 
 Where a game never had a building that such a mix needs, we have drawn one.
 
+## Stocks, and why a workshop stands still
+
+In Settlers III and IV you can say how much of a good shall lie in stock, on the page
+of the goods in stock or in the window of the workshop (option *Target stocks*).
+Workshops pause while there is enough. The window of a workshop says why it stands
+still, and at mines and fishermen how the last tries went (option *Why a workshop
+stands still*). Both are off in Vanilla.
+
+On maps of Settlers IV the tribes of Settlers III can build stone mines, and maps with
+too few stones get some in the mountains (option *Stone from the mountains*).
+
+## The Settlers I at the original's pace
+
+Trees and corn grow as slowly as they did (corn is ripe after about 16 minutes),
+miners eat in one of eight rounds, more carriers come to a busy road, and knights
+attack by the original's rules. If that is too slow for you, choose the quick pace:
+option *Pace and rules (I)*. The **special click** of the original is the right mouse
+button or a finger held down: it opens houses, sites and flags, attacks an enemy's
+house and ends a road you are building.
+
 ## The Dark Tribe
 
 In Settlers IV the Dark Tribe can be chosen in free play and online (option *Play
@@ -48,6 +68,22 @@ the Dark Tribe*, on in Recommended). It has no goods. Its mushroom farms on
 dark land bring mana, mana pays for buildings and soldiers, the dark gardener
 spreads the dark land, and defeated enemies become slaves. Computer players can
 play it, too.
+
+## How a match is won
+
+A free match of Settlers III and IV can have another goal than the usual one, chosen
+among the rules of the match (option *Goal of the match*):
+
+- **Territorial Lord**: hold more than half of the land for 20 minutes without a break.
+- **Territorial Time**: the same, or the most land when the time is up.
+- **Collectors**: every good in stock counts, a tool or weapon more than a trunk; the
+  most points when the time is up win.
+- **Most settlers**: the most settlers and soldiers when the time is up.
+- **Last one standing**: whoever loses the last tower has 10 minutes to take or build
+  another one, as long as there are soldiers.
+
+Teams count together, and the match shows how far everybody is. Widelands has its own
+ways to win, chosen in the same place. Computer players do not aim for these goals yet.
 
 ## Where you begin
 

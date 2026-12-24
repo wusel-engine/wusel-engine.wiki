@@ -12,7 +12,8 @@ them for you. Open **Options**.
 | **Vanilla+** | Feels the same, with obvious conveniences (a window of any size, the full-screen key, touch buttons) and fixes. |
 | **Recommended** (default) | A bit further: replays, split screen, shared tribes and co-op campaigns in network games, and more conveniences — but no changes to how the game plays. |
 
-Choose a preset with **‹ ›** next to its name. **Copy** makes your own
+The first start asks how you want to play and chooses one of them; you can change it at
+any time. Choose a preset with **‹ ›** next to its name. **Copy** makes your own
 preset from the current one; **Rename** and **Delete** work on your own
 presets. If you change a setting while a built-in preset is chosen, the
 engine makes a personal copy of it for you and switches to it — the
