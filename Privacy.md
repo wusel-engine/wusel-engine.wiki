@@ -46,6 +46,16 @@ match or a replay that needs [another release](Multiplayer#different-releases) f
 that one from GitHub, each when you press the button for it. *My downloads* opens the archives
 and maps in your downloads folder to see what they are; nothing of it leaves your computer.
 
+## Reports you write yourself
+
+A report sends only what you see and choose on its page (see
+[Reporting a bug](Reporting-bugs)): your words, and, if you leave them ticked, a
+picture of the screen, the match, the log and details of your device. Names, folders
+and addresses are taken out of the match and the log before anything is sent. It goes to
+Warpzone's server (`warpzone.gg`), and only the makers of Wusel Engine read it. What
+goes along is deleted after 30 days, the text after 180. Nothing is sent unless you
+press **Send**.
+
 ## Network games
 
 Network games connect your computer directly to the other players'
