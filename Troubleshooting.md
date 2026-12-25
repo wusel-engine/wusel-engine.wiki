@@ -30,13 +30,14 @@ to reach the settings:
 It works in every game of the engine.
 
 **It stutters, or two computers show different things** — *Options → Advanced
-→ For testing → Debug view* puts a page over the match: ticks and pictures per second and how
-long they take, the memory, how many settlers there are, the state of the
+→ For testing → Debug view* puts a page over the match: ticks and pictures per
+second and how long they take, the memory, how many settlers there are, the state of the
 random numbers, and every 500 ticks a checksum of the whole match, which must
 be the same on all computers of a network game. Below stands everything the
 rules know about the place under the pointer: ground, height, owner, and the
-building there with its state. Ctrl+F3 hides the page and brings it back. A
-screenshot of it helps with a [report](Reporting-bugs).
+building there with its state (in a network game against others only if its
+rules allow cheats). Ctrl+F3 hides the page and brings it back. A screenshot of
+it helps with a [report](Reporting-bugs).
 
 The first line of the page leads to the other players: click or tap its right
 half for the next one and its left half for the one before, or press Shift+F3
