@@ -41,6 +41,18 @@ the lobby shows):
 A VPN for games (ZeroTier, Tailscale, …) works as well: then it is like a
 local network and needs no port forwarding.
 
+## Speed
+
+Everybody in a match has the same speed. The host can set it before the match, from 50 % to
+400 %: **Settings → Everything → Multiplayer → Speed with others**. If one machine is too slow
+for it, all wait for that one; the number in brackets beside the clock says what is reached.
+
+## Playing on from a replay
+
+Open a replay, go to any moment of it and press **Play on from here**. A page asks who
+plays which settlement: you alone, or everybody in the room, with computer players, friends
+who come later or nobody for the rest. Afterwards you can go back to the replay together.
+
 ## When something goes wrong
 
 - **Somebody drops out**: the computer plays their settlement until they
@@ -52,4 +64,8 @@ local network and needs no port forwarding.
 - **Saving**: every player keeps network saves (F5, and an autosave);
   any of them can host the save again and everybody gets their seat back.
 
-Chat: press **Enter** in the game, or **Shift+Enter** to write to your allies only.
+Chat: press **Enter** in the game, or **Shift+Enter** to write to your allies
+only. In The Settlers IV you also choose at the line itself whom it is for
+(a click on *To everybody*, or Tab while you write): everybody, your allies or
+one player. Nobody else gets such a line. If the host still plays an older
+release that cannot do this, nothing is sent and the game tells you.

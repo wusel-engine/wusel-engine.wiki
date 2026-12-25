@@ -66,9 +66,14 @@ except that signs which stay are a rule of the game.
 
 | Setting | What it shows | On in |
 |---|---|---|
-| **Numbers to keep an eye on** | idle settlers, soldiers, stocks of your choice and the time of the match, below the side panel or in the upper right corner | none: switch it on |
+| **Numbers to keep an eye on** | idle settlers, soldiers, stocks of your choice and the time of the match; in The Settlers IV below the side panel where there is room, else in the upper right corner (see below) | none: switch it on |
+| **Panel and messages to the edge** (IV) | on high screens the side panel goes on down to the lower edge, and messages and chat use all of that edge | Vanilla+, Recommended |
+| **Messages and chat** (IV) | *With the time*: on solid ground, each line with the time of the match. *Apart*: a list of what waits for you, one of what is done, and the chat beside it (see below) | Vanilla+ (*With the time*), Recommended (*Apart*) |
+| **How well a workshop works** | "Efficiency: 60 %" in the window of a workshop, and why it stands still; point at it for details | Vanilla+, Recommended |
+| **More about your goods** (IV) | a page for every good: what is free, what was made and used, who takes it | none: switch it on |
 | **Signs over houses** | which of your houses stand still, and why, and towers without soldiers; or only what needs you | Recommended (*What needs you*) |
 | **Rings around spells, towers and soldiers** | what a spell reaches and how near the priest has to go for it, how far the bowmen of a selected tower shoot, the land a new tower takes; if you like, also how far the selected bowmen, war machines and warships shoot | Recommended (*Spells and towers*) |
+| **Working area** (IV) | where the people of a building work: while you set the place, as in the original, or whenever the building is chosen | all (*While you set it*) |
 | **Attacks on the small map** | red rings where you are attacked, for half a minute | Vanilla+, Recommended |
 | **Soldiers by rank** (III) | click the strength on the page about soldiers: how many of each arm and rank, what a hit of theirs does abroad, their health | Vanilla+, Recommended |
 | **Signs of geologists stay** | the signs on the mountains stay until somebody builds there | Recommended |
@@ -78,9 +83,35 @@ With signs or rings switched on, **Ctrl+K** shows all of them at once: every
 reason over every house, and what all towers in view can hit, also those of
 enemies you can see. The same key hides them again.
 
+### Your own numbers
+
+Switch on *Numbers to keep an eye on*. Click the numbers to choose what they
+count, or take a ready set: *Little*, *Economy*, *War*, *Everything*. A set you
+have put together yourself can be kept under a name; it travels with your preset
+when you share that. Drag a number to put it somewhere else. In The Settlers IV
+a **right click on a number of any page of the panel** adds it, and a second one
+takes it away; a right click on one of your numbers leads to what is counted.
+(With a finger: hold it for half a second. With a controller: the button that
+gives orders.)
+
+### Goods and target stocks
+
+*More about your goods* opens a page when you click a good on the page of all
+goods: in stock, free (planned for nothing), made and used over time, and who
+takes it. A switch on the page of all goods shows what is free beside every
+number; it turns red when it gets less.
+
 *Target stocks* (Economy, III and IV, off in all presets) is a rule of the game:
 you set how much of a good shall lie in stock, and a workshop that makes only
 this good pauses while there is enough. Without a number nothing changes.
+
+### Messages that wait
+
+With *Messages and chat: Apart* the message box of The Settlers IV has a list of
+what is still open and one of what is done. A message is done by itself when its
+reason is gone, by a click, or with the cross at its end. The same message from
+several places is one line, and each click goes to the next place. The chat
+stands beside the list, or behind a tab of its own on narrow screens.
 
 ## Production chains
 

@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installing](Installing)
 - [Game files](Game-files)
+- [Games and add-ons](Games-and-add-ons)
 - [The games](The-games)
 - [Maps](Maps)
 - [Settings and presets](Settings-and-presets)

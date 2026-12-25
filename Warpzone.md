@@ -14,8 +14,8 @@ on GitHub, plus online play through Warpzone.
 
 ## What it adds
 
-- **Online rooms**: public games in the room list, private rooms with a
-  code, and a ranked 1 vs 1 ladder.
+- **Online rooms**: public games in the room list, and private rooms with a
+  code.
 - **Accounts and friends**: see who is playing, host games for your
   friends only and join theirs.
 - **Achievements** and **cloud saves** for your campaign progress and saves.

@@ -29,9 +29,9 @@ the keys of its original.
 | B | back to the last place |
 | L | go to the last message |
 | P, Pause | pause |
-| + / − | faster / slower |
+| + / − | faster / slower, for whoever plays alone: 0.1×, 0.5×, 1× to 10×, 30×, 60×. The speed stands beside the clock; "30× (18)" means that this machine reaches 18× |
 | Esc | cancel; with nothing to cancel, the menu |
-| **F9**, F12 | one minute ahead, for whoever plays alone |
+| **F9**, **F12** | one minute ahead, for whoever plays alone; press it several times for several minutes, any other key or click stops it |
 | F10 | the game's menu |
 | F5, Ctrl+S | quick save |
 | F11, Alt+Enter | full screen |
@@ -56,6 +56,7 @@ Recommended). What these letters do otherwise is then done with Shift held.
 | Ctrl+L | quick load | I, II, IV, Widelands |
 | F1 | help, manual, encyclopedia | I, II, IV, Widelands |
 | Shift+Enter | chat with allies | I, II, III, IV, Widelands |
+| Tab, while you write | whom the line is for: everybody, allies, one player | IV |
 | F4 | to the buttons of the panel and back | I, II, III |
 | Space | show where buildings fit | I, II, Widelands |
 | N | messages | I, II, Widelands |

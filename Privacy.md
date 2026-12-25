@@ -40,9 +40,11 @@ Warpzone build sends them to Warpzone instead (see [Warpzone](Warpzone)).
 
 ## Only if you ask for it
 
-The page *Game files* downloads the data of Widelands from the project's own page, and a
+The page *Games and add-ons* downloads the data of Widelands and its map packs, and the maps of
+Return to the Roots, from the projects' own pages, and a
 match or a replay that needs [another release](Multiplayer#different-releases) fetches
-that one from GitHub, each when you press the button for it.
+that one from GitHub, each when you press the button for it. *My downloads* opens the archives
+and maps in your downloads folder to see what they are; nothing of it leaves your computer.
 
 ## Network games
 
