@@ -10,13 +10,14 @@ Wusel Engine updates itself afterwards (you can turn that off, see
 1. Download **`wusel-engine-…-setup.exe`** and start it.
 2. A small window shows three ways and the games it has found (Ubisoft Connect,
    GOG, the usual folders). Press the large button:
-   - **Install**: for you, on this computer, with entries in the start menu
-     and on the desktop. No administrator is needed.
-   - **Everything in one folder** (portable): the program, your settings and
-     your savegames stay together in a folder of your choice, for example on
-     a stick. Nothing else on the computer is changed.
+   - **Install**: for you, on this computer, with an entry in the start menu.
+     No administrator is needed.
+   - **Everything in one folder** (portable): your own copy, with the program,
+     your settings, accounts and savegames together in a folder of your
+     choice, for example on a stick. Nothing else on the computer is changed.
    - **Only start it**: to try it out. Nothing is installed.
-3. *More* has the folder, the shortcuts and the language. If a game is missing,
+3. *More* has the folder, the entry in the start menu, one on the desktop if you
+   want it, and the language. If a game is missing,
    press it and choose its folder; that can wait until later, too
    (*Games and add-ons*).
 4. **Play now**.
@@ -38,10 +39,11 @@ first time, it asks once where it is to live, with the same three choices.
 
 For administrators, without a window:
 
-    wusel-engine-…-setup.exe --silent [--to <folder>] [--portable] [--no-menu] [--no-desktop]
+    wusel-engine-…-setup.exe --silent [--to <folder>] [--portable] [--no-menu] [--desktop]
     wusel-engine.exe --uninstall --silent [--all]
 
-(`--all` also deletes settings and savegames.)
+(`--desktop` puts an entry on the desktop, too; over an older version the entries
+stay as they are. `--all` also deletes settings and savegames.)
 
 `wusel-tool-…-windows.zip` is not needed to play: a small program for a terminal,
 for people who make maps (it is there for Linux, too).
