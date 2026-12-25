@@ -31,11 +31,11 @@ the keys of its original.
 | P, Pause | pause |
 | + / − | faster / slower |
 | Esc | cancel; with nothing to cancel, the menu |
-| **F9** | one minute ahead, for whoever plays alone |
+| **F9**, F12 | one minute ahead, for whoever plays alone |
 | F10 | the game's menu |
 | F5, Ctrl+S | quick save |
 | F11, Alt+Enter | full screen |
-| Print, F12 | screenshot |
+| Print, Ctrl+F12 | screenshot |
 | Enter | chat |
 | J, Ctrl+J, Shift+J | signals to allies: look here, attack here, help here |
 | I | goods in stock |
@@ -116,7 +116,8 @@ The page *Controls* lists them for each game. Those of The Settlers IV:
 | 0–9 / Ctrl+0–9 | select / set one of ten groups |
 | Space | go to the place of the last message |
 | H | go home |
-| F1, F6, F7, F9 | the manual, the players, the clock, one minute ahead |
+| F1, F6, F7 | the manual, the players, the clock |
+| F9, F12 | one minute ahead |
 
 ### Keys from Settlers United
 
