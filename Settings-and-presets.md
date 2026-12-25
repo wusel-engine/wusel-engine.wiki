@@ -94,11 +94,26 @@ preset.
 
 Whoever plays alone can use the cheats of the original games, as there: the
 words and keys are the same ones. In a network game they work only if the host
-has switched on **Cheats** (under Gameplay); everybody sees
-that in the rules of the game. The same rule decides whether the [debug
-view](Troubleshooting) may show the other players there. A match in which
-somebody has switched cheats on, or has looked at others that way, counts for
-no achievement, no best time and no ladder.
+has switched on **Cheats** (under Gameplay); everybody sees that in the list of
+games and in the rules before the match begins. The same rule decides whether
+the [debug view](Troubleshooting) may show the other players there.
+
+The first cheat of a match asks whether you mean it, because it cannot be taken
+back: from then on the match counts for no achievement, no best time and no
+ladder. A small sign at the edge of the picture says so, and it stays with the
+match, its savegames, its replay and its statistics. The option **Ask before
+cheating** switches the question off.
+
+Where cheats are allowed, the menu of the match has the page **Players and
+cheats**. It lists everybody in the match. Alone you can go on playing as
+somebody else there, look at what they have and plan, show the whole map, give
+goods, settlers or soldiers, and let a player win or lose. Beside each button
+stands the word or key of the original, if there is one. In a network game each
+player can do that only for themselves.
+
+Whoever has the debug view on in such a network game is marked for everybody:
+**[DEBUG]** stands before the name, in the lobby, the chat, the list of players,
+the statistics, savegames and replays.
 
 ## Numbers
 

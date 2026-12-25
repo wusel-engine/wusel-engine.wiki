@@ -65,7 +65,7 @@ Recommended). What these letters do otherwise is then done with Shift held.
 | Ctrl+Q | end the game | I, II, Widelands |
 | F6 | players | IV, Widelands |
 | × on the number pad | normal speed | IV, Widelands |
-| Ctrl+F3 | hide and show the debug view, if that option is on | all |
+| Ctrl+F3 | hide and show the debug view, if that option is on or cheats are allowed | all |
 | Shift+F3 / Ctrl+Shift+F3 | with the debug view: look at the next / previous player | all |
 | Shift+B | forward to the next place | III, IV |
 | Delete | demolish | III, IV |

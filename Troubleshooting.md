@@ -29,14 +29,31 @@ to reach the settings:
 
 It works in every game of the engine.
 
+**Start options** — from a terminal, or in a shortcut behind the name of the
+program:
+
+| Option | What it does |
+|---|---|
+| `--fullscreen`, `--windowed` | the whole screen, or a window |
+| `--size 1600x900` | how large the window is |
+| `--load FILE` | goes on with a savegame |
+| `--replay FILE` | shows a replay |
+| `--no-world` | the interface without the world, see above |
+| `--debug` | cheats are allowed in your matches and the debug view is on from the beginning; nobody asks before the first cheat |
+
+`--debug` changes nothing in a network game whose host does not allow cheats.
+Where the host allows them, everybody sees **[DEBUG]** before your name.
+
 **It stutters, or two computers show different things** — *Options → Advanced
-→ For testing → Debug view* puts a page over the match: ticks and pictures per second and how
-long they take, the memory, how many settlers there are, the state of the
+→ For testing → Debug view* puts a page over the match: ticks and pictures per
+second and how long they take, the memory, how many settlers there are, the state of the
 random numbers, and every 500 ticks a checksum of the whole match, which must
 be the same on all computers of a network game. Below stands everything the
 rules know about the place under the pointer: ground, height, owner, and the
 building there with its state. Ctrl+F3 hides the page and brings it back. A
-screenshot of it helps with a [report](Reporting-bugs).
+screenshot of it helps with a [report](Reporting-bugs). Where cheats are allowed,
+which is always so when you play alone, Ctrl+F3 works without the setting too. In
+a network game without cheats the page tells only of places in your own land.
 
 The first line of the page leads to the other players: click or tap its right
 half for the next one and its left half for the one before, or press Shift+F3
