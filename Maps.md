@@ -46,6 +46,6 @@ The rough sketch has the same page, also with the number of times the finished l
 
 ## Random maps
 
-**Symmetry** is at the top of the settings and has pictures as well. Below it: how many times the finished land is
-repeated side by side and below each other. All parts are exactly the same, so everybody has the same chances.
+**Symmetry**, one of the first settings, opens a page with a small picture of each kind. There you also choose how
+many times the finished land is repeated side by side and below each other. All parts are exactly the same, so everybody has the same chances.
 Players and size are those of one part. Codes of older versions still make the same maps.
