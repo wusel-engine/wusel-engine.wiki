@@ -90,6 +90,13 @@ among the rules of the match (option *Goal of the match*):
 Teams count together, and the match shows how far everybody is. Widelands has its own
 ways to win, chosen in the same place. Computer players do not aim for these goals yet.
 
+**After the end** nobody is sent away. A small window tells how it went and asks: stay,
+the statistics, or the menu. Whoever has won plays on for as long as they like. Whoever
+has lost looks on but gives no more orders, and sees the whole land as soon as no ally
+of theirs still plays. In a mission that was lost the land stays hidden, because you may
+want to try it again. This is the option *After the end* (Gameplay); the preset *Vanilla*
+shows the sign of the original instead, and a click on it ends the match.
+
 ## Where you begin
 
 The setup of a free game has options for the start positions:
