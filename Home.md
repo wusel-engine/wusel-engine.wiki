@@ -14,7 +14,9 @@ and handhelds.
 **More**
 
 - [The games](The-games): what each of them can do already, and how to mix them
+- [Maps](Maps): repeating, symmetry, random maps
 - [Network games](Multiplayer): local network, direct address, port forwarding
+- [Playing on Warpzone](Warpzone): online rooms, friends, cloud saves
 - [Controls](Controls): mouse and keyboard, controllers, touch, Steam Deck
 - [Troubleshooting](Troubleshooting)
 - [Privacy](Privacy): what updates and crash reports send, and how to turn them off

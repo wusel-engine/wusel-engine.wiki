@@ -9,10 +9,12 @@ at least one of the games; every game you have can be played.
 | **The Settlers III** | History Edition (Ubisoft), Ultimate Collection (GOG) | `GFX` with `Siedler3_…` files, `Map`, `SND` |
 | **The Settlers II** | History Edition (Ubisoft), Gold Edition (GOG) | `DATA`, `GFX`, `WORLDS` |
 | **The Settlers** | History Edition (Ubisoft) | `SPAE.PA` or `SPAD.PA` (in `loca`) |
-| **Widelands** | free, version 1.3.1 | download it in the game: **Options → Game files** |
+| **Widelands** | free, version 1.3.1 | download it in the game, on the page **Game files** |
 
-Always use the whole game folder. **Options → Game files** in the main menu
-shows which games were found and where, and lets you name a folder.
+Always use the whole game folder. The page **Game files** (in the main menu under
+**Options → Advanced**; it comes by itself as long as no game is found) shows which
+games were found and where, and lets you choose a folder. A folder with several
+games in it works as well.
 
 ## Windows
 
@@ -23,9 +25,11 @@ Installed copies are found by themselves (Ubisoft Connect and GOG).
 Copies installed with Wine, Lutris, Heroic or Steam (as a non-Steam game
 through Proton) are usually found by themselves. Otherwise copy the game
 folders from a Windows computer into `~/Games` (one folder for each game),
-or start the engine with the variables below.
+or choose them on the page **Game files**.
 
-## Naming the folders yourself
+## Environment variables
+
+They name the folders, too, and count before everything that is found by itself:
 
 | Variable | Game |
 |---|---|
@@ -39,26 +43,21 @@ For example `WUSEL_DATA=/path/to/the/game wusel-engine`.
 
 ## macOS
 
-The game has no Mac version, so copy the game folder from a Windows
-computer (or a CrossOver/Wine bottle) to your Mac, for example to
-`~/Games/Settlers IV`, and point the engine at it:
-
-    WUSEL_DATA="$HOME/Games/Settlers IV" "/Applications/Wusel Engine.app/Contents/MacOS/wusel-engine"
+The games have no Mac version, so copy their folders from a Windows computer
+(or a CrossOver/Wine bottle) into a folder `Games` in your home folder, for
+example `~/Games/Settlers IV`. They are found there by themselves. For another
+place choose the folder on the page **Game files**.
 
 ## Android
 
 Copy the game folders from your computer to the device (USB cable, or a
-cloud drive) into one of these places. The Settlers IV goes into a folder
-`S4`, the others into `S3`, `S2` and `S1`:
+cloud drive), best into a new folder `WuselEngine` on the internal storage, or
+into `Download/WuselEngine`. There may be several games in it. The app asks for
+"All files access" the first time and finds them by itself.
 
-- `Android/data/io.github.wusel_engine/files/` (for example `…/files/S4`) —
-  needs no permission;
-- `S4`, `S3`, `S2`, `S1` or `Download/S4` … on the internal storage — the app
-  asks for "All files access" the first time.
-
-If the files are missing, the app shows where it looked.
+- For another place choose the folder on the page **Game files**.
+- `Android/data/io.github.wusel_engine/files/` needs no permission.
 
 ## Handhelds
 
-Copy the folder of The Settlers IV into `ports/wuselengine/gamedata`, or a
-folder for each of your games.
+Copy the folder of each of your games into `ports/wuselengine/gamedata`.

@@ -8,9 +8,9 @@ on GitHub, plus online play through Warpzone.
 
 1. Get the Warpzone launcher from [warpzone.gg](https://warpzone.gg)
    (Windows, Linux, macOS, Android).
-2. Pick **Wusel Engine** and install it. The launcher finds your
-   Settlers IV game files (see [Game files](Game-files)) and keeps the game
-   up to date.
+2. Pick **Wusel Engine** and install it. The launcher asks for your copy of
+   The Settlers IV, usually finds it by itself, and keeps the game up to date.
+   Your other games are found by the engine (see [Game files](Game-files)).
 
 ## What it adds
 

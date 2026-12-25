@@ -5,8 +5,8 @@ and tell us:
 
 - what you did, what you expected and what happened instead;
 - your system (Windows/Linux/macOS/Android, the device) and the version of
-  Wusel Engine (bottom right in the main menu);
-- your game: History Edition or Gold Edition;
+  Wusel Engine (on the page *Thanks* of the main menu);
+- which game, and whose edition: Ubisoft's History Edition or the one from GOG;
 - a screenshot, a savegame or a replay if it helps (they hold no personal
   data); the log, if you have it (see [Troubleshooting](Troubleshooting)).
 

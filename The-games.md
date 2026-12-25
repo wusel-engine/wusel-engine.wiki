@@ -38,11 +38,12 @@ You need the files of every game that takes part.
   the land looks as its maker saw it, and the buildings are those of Settlers II
   or our own. The option *More stone in the mountains* adds marble and diamonds where a map
   has too little.
-- **One game with the pictures of another**: Settlers I with those of II, III or
-  IV, Settlers II with those of III or IV, Settlers III with those of IV, or
-  Settlers IV with the tribes of III. In Settlers II you also choose which people
-  of the other game yours looks like. Options in **Display**; they change nothing
-  but the picture. F7 (Shift+F7 in Settlers IV) switches during a match.
+- **One game with the pictures of another**: Settlers I or Widelands with those of II,
+  III or IV, Settlers II with those of III or IV, Settlers III with those of IV, or
+  Settlers IV with the tribes of III. In Settlers I and II and in Widelands you also
+  choose which people of the other game yours looks like. Options in **Display**; they
+  change nothing but the picture. F7 switches during a match (Shift+F7 in Settlers IV if
+  you play with the keys of the originals).
 
 Where a game never had a building that such a mix needs, we have drawn one.
 
@@ -50,9 +51,9 @@ Where a game never had a building that such a mix needs, we have drawn one.
 
 In Settlers III and IV you can say how much of a good shall lie in stock, on the page
 of the goods in stock or in the window of the workshop (option *Target stocks*).
-Workshops pause while there is enough. The window of a workshop says why it stands
-still, and at mines and fishermen how the last tries went (option *Why a workshop
-stands still*). Both are off in Vanilla.
+Workshops pause while there is enough. This is off until you switch it on. The window of
+a workshop says how well it works, and why nobody works there (option *How well a
+workshop works*, on in Vanilla+ and Recommended).
 
 On maps of Settlers IV the tribes of Settlers III can build stone mines, and maps with
 too few stones get some in the mountains (option *Stone from the mountains*).
@@ -111,5 +112,5 @@ be [repeated side by side](Maps): 2 × 2 copies of a map for 4 have room for 16.
 
 ## Computer players
 
-Every game has several to choose from. The ones that cheat say so in the
-list. **More → Computer players** opens an editor to build your own.
+There are several to choose from. The ones that cheat say so in the
+list. **Computer players** in the main menu opens an editor to build your own.

@@ -37,6 +37,7 @@ on the [Controls](Controls) page.
    scroll down, **Open Anyway**.
 
 macOS support is new: please [report](Reporting-bugs) what does not work.
+The macOS file of a new version may come a little later than the others.
 
 ## Android
 
@@ -55,7 +56,7 @@ Vulkan.
 ## Handhelds (PortMaster) — experimental
 
 `wusel-engine-…-portmaster.zip` is a PortMaster package for Linux
-handhelds. Unpack it into the `ports` folder of your SD card and copy your
-game files into `ports/wuselengine/gamedata`. **It does not run yet on
+handhelds. Unpack it into the `ports` folder of your SD card and copy the
+folder of each of your games into `ports/wuselengine/gamedata`. **It does not run yet on
 devices without a desktop** (most handhelds): the engine still needs a
 display path for them. This page will say when it does.

@@ -1,16 +1,16 @@
 # Privacy
 
 Wusel Engine needs no account and collects nothing about you. Three
-things use the internet; each can be switched off — on the screen shown at
-the first start, and later under **Options → Engine settings… → General**.
+things use the internet by themselves; each can be switched off, on the page of
+the first start and later under **Options → Advanced → General**.
 
 ## Automatic updates (on by default)
 
 At start, the game asks GitHub for the newest release
 (`api.github.com/repos/wusel-engine/wusel-engine/releases`). If there is
-one, it downloads the package for your system from GitHub, checks it
+one for your system, it downloads the package from GitHub, checks it
 against the release's checksums and installs it at the next start (or
-right away if you choose *Restart now*) — never in the middle of a game.
+right away if you choose *Restart now*), never in the middle of a game.
 GitHub sees an ordinary download (your IP address, as with any website).
 
 ## What's new (on by default)
@@ -37,6 +37,12 @@ project collects them into [issues labelled
 `crash`](https://github.com/wusel-engine/wusel-engine/issues?q=label%3Acrash) —
 so anybody can read them, which is why they hold nothing personal. The
 Warpzone build sends them to Warpzone instead (see [Warpzone](Warpzone)).
+
+## Only if you ask for it
+
+The page *Game files* downloads the data of Widelands from the project's own page, and a
+match or a replay that needs [another release](Multiplayer#different-releases) fetches
+that one from GitHub, each when you press the button for it.
 
 ## Network games
 

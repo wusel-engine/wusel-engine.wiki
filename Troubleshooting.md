@@ -1,24 +1,24 @@
 # Troubleshooting
 
-**"Game data not found"** — see [Game files](Game-files). The screen lists
-every place that was searched.
+**A game is not found** — choose its folder on the page *Game files*, see
+[Game files](Game-files).
 
-**Texts or buttons are missing or show odd names** — `S4_Main.exe` is
-missing from the game folder: copy it too.
+**Texts or buttons are missing or show odd names in The Settlers IV** —
+`S4_Main.exe` is missing from the game folder: copy it too.
 
 **The window stays black / the game does not start** — Wusel Engine needs
 Vulkan, Metal or DirectX 12 graphics. Update your graphics driver. On
 Linux, `WGPU_BACKEND=gl wusel-engine` tries OpenGL instead.
 
-**No sound** — check the volumes under Options; on Linux the engine uses
+**No sound** — check the volumes under *Options*; on Linux the engine uses
 ALSA (PipeWire and PulseAudio provide it).
 
 **Network game not in the list** — the host and you must be on the same
 network and allow UDP ports 47624–47632 in the firewall; or join by address
 (see [Network games](Multiplayer)).
 
-**A weak or virtual computer** — *Settings → Advanced → Interface without the
-world* draws only the panels, lists and the small map of a match, not the land
+**A weak or virtual computer** — *Options → Advanced → For testing → Interface
+without the world* draws only the panels, lists and the small map of a match, not the land
 and what is on it. The match itself runs as always, also over the network, so
 you can follow it, give orders in the panels and let it run beside other things.
 Click the small map to choose a place, and switch the setting off again to look
@@ -29,8 +29,8 @@ to reach the settings:
 
 It works in every game of the engine.
 
-**It stutters, or two computers show different things** — *Settings → Advanced
-→ Debug view* puts a page over the match: ticks and pictures per second and how
+**It stutters, or two computers show different things** — *Options → Advanced
+→ For testing → Debug view* puts a page over the match: ticks and pictures per second and how
 long they take, the memory, how many settlers there are, the state of the
 random numbers, and every 500 ticks a checksum of the whole match, which must
 be the same on all computers of a network game. Below stands everything the

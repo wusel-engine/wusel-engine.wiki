@@ -5,9 +5,9 @@ button in all of them**: The Settlers I, II, III and IV and Widelands. That is
 how the presets Vanilla+ and Recommended begin. With **Vanilla** every game has
 the keys of its original.
 
-- The option is *Keys and buttons* (Settings → Interface): *Original* or *The
+- The option is *Keys and buttons* (Options → Advanced → Interface): *Original* or *The
   same in every game*.
-- Every key can be changed under **Settings → Controls**. *All games* changes it
+- Every key can be changed under **Options → Controls**. *All games* changes it
   everywhere at once; the page of a game changes it only there.
 - What you have changed yourself always stays, whichever preset you choose.
 - Where an original has another key for something, that key goes on working too,
@@ -128,7 +128,7 @@ lies in the folder of your game.
 
 There are two ways to play with a controller, the same in all games (option
 *Controller made for strategy*, on in Vanilla+ and Recommended). All buttons can
-be changed under Settings → Controls → Controller. The names here are those of an
+be changed under Options → Controls → Controller. The names here are those of an
 Xbox controller; LT and RT are the triggers, LB and RB the bumpers, View is the
 Back or Select button.
 
