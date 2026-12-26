@@ -17,9 +17,10 @@ second switch does the same for the campaigns alone. *All presets* and its searc
 (Classic was called Vanilla+ and Modern was called Recommended before; files, texts and savegames of
 that time work as they are.)
 
-The first start asks which interface you would like: **as in the original**, **in the style of the
-game**, or **one interface for all games**. You can change it at any time: the
-options begin with the preset that counts now. If you change a setting while a built-in
+The first start asks one thing: **Which game?** Whoever chooses a game comes to its own menu, in its colours, with
+its campaigns, maps and tribes. The one interface for all games, **Wusel**, can be chosen beside it, and the page is
+always one press away in the menu. The options
+begin with the preset that counts now. If you change a setting while a built-in
 preset is chosen, the engine makes a personal copy of it for you and switches to it; the
 built-in presets stay as they are. The page **Presets** (in the options, *All presets*) has all of
 them: copy, rename, compare, share and delete them there, give them a star, or put
@@ -37,6 +38,9 @@ A preset holds everything: menus, looks, handling and rules. The page of a match
 Press the name to see every change, to go back to the preset, or to choose another one. Choosing here only
 changes the rules of matches. Your menu, its look and your handling stay as they are. The arrows go through
 the presets and back to your own rules without losing them.
+
+A mission of a campaign takes only its **rules** from the preset for campaigns. How it looks and how you handle it is
+as you have set it, and can be changed during the mission.
 
 Peace time, the choice of tribes and how people begin stand beside the rules: they do not make them "own".
 
@@ -84,9 +88,9 @@ everything. Select a setting to read what it does; a right click
   small map is seen as a whole); the **HD graphics** and the **HD ground** of
   Settlers IV, if you have the HD patch; in the other games, whose buildings,
   settlers, goods, nature and ground you see.
-- **Interface** — the look of the **main menu** (Village, Storybook, Living
-  map, Toy box, Oak, Carved in stone, or the original one of Settlers IV, which
-  only starts Settlers IV), whether computer players play behind it, and the time of day in it; the touch buttons on phones and tablets; replays (recording
+- **Interface** — the look of the **main menu**: that of the chosen game, or "Wusel" for all games, with a plain first
+  page or with the village whose houses lead on (*Start page*). More styles (Storybook, Living map, Toy box, Oak,
+  Carved in stone) are among the *Expert options*. Also whether computer players play behind it, and the time of day in it; the touch buttons on phones and tablets; replays (recording
   every game, the Replays button in the main menu); **places for buildings**
   (Settlers I, II, Widelands: signs on the map show which building fits
   where: never, with touch, or always).
@@ -94,8 +98,8 @@ everything. Select a setting to read what it does; a right click
   (several players run one settlement) and co-op campaigns in network games.
 - **Gameplay** — rules that differ from the original, among them **Pace and rules**
   (Settlers II as in the original, or slower as in Return to the Roots), the
-  balancing of **monoSettlers** for Settlers III, **More tribes** and **Play the
-  Dark Tribe** (see [The games](The-games#mixing)).
+  balancing of **monoSettlers** for Settlers III, **Tribes from other games** and **Show experimental things**, which
+  also offers the Dark Tribe to play yourself (see [The games](The-games#mixing)).
 - **Economy** and **Military** — more rules, most of them for Settlers II: mines,
   wells, foresters, trade, waterways, ranks, catapults, attacks by ship and so on. Most
   of them are off until you switch them on.

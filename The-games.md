@@ -6,11 +6,11 @@ to the original.
 
 | Game | What works | Not yet |
 |---|---|---|
-| **The Settlers** | every world by its number, the missions, the training games | map editor, mixing with Settlers II |
-| **The Settlers II** | free games, the campaigns, war, seafaring, trade, all additions known from Return to the Roots, map editor, random maps | |
+| **The Settlers** (experimental) | every world by its number, the missions, the training games | map editor, mixing with Settlers II |
+| **The Settlers II** (experimental) | free games, the campaigns, war, seafaring, trade, all additions known from Return to the Roots, map editor, random maps | |
 | **The Settlers III** | free games and missions, all four tribes and those of Settlers IV, magic, ships, machines of war, map editor, random maps | some details differ from the original |
 | **The Settlers IV** | everything: all tribes, campaigns, add-ons, free and network games, map scripts, map editor, random maps | |
-| **Widelands** | free games with all five tribes, tutorials, campaigns, ways to win, ships, ferries, expeditions, markets, sounds and music | naval battles; computer players do not build ships; Widelands' own add-ons |
+| **Widelands** (experimental) | free games with all five tribes, tutorials, campaigns, ways to win, ships, ferries, expeditions, markets, sounds and music | naval battles; computer players do not build ships; Widelands' own add-ons |
 
 ## Random maps
 
@@ -22,7 +22,10 @@ looking land that follows it. A map can be shared as a short text, see
 
 ## Mixing
 
-You need the files of every game that takes part.
+You need the files of every game that takes part. A match offers the tribes of its map alone until you switch on
+**Tribes from other games** below them; in a room it counts for everybody. The list says by whose rules each tribe
+plays. What has a flask beside its name still changes: it is offered with the option
+**Show experimental things**.
 
 - **Tribes of Settlers II, III and IV on one map**: choose a map of Settlers III
   or IV and give the players tribes of any of the three. Each tribe keeps its own
@@ -32,7 +35,7 @@ You need the files of every game that takes part.
   Romans of IV can be chosen in Settlers III, the Egyptians, Asians, Amazons and
   Romans of III in Settlers IV. They live by the rules of the game they are guests in,
   with their own buildings, prices, drink, special fighter, war machine and spells.
-  Option *More tribes*, on in Modern.
+  Experimental, like the tribes of Settlers II on maps of III and IV.
 - **The tribes of Widelands on maps of The Settlers II** and of Return to the
   Roots: choose *Whose tribes* before the match. With the graphics of Settlers II
   the land looks as its maker saw it, and the buildings are those of Settlers II
@@ -119,8 +122,8 @@ be [repeated side by side](Maps): 2 × 2 copies of a map for 4 have room for 16.
 
 ## Computer players
 
-There are several to choose from. The ones that cheat have a star in the list of players, and the page says what it
-means. **Computer players** in the main menu opens an editor to build your own.
+There are several to choose from. The list says **cheats** beside one that is given goods, soldiers or settlers for
+nothing during the match. More at the start or stronger soldiers are a **bonus**, which is said as well. **Computer players** in the main menu opens an editor to build your own.
 
 A new match has a computer player on **every free place**. *Computer players* near the top says how strong all of
 them are; whom you change at their place stays as you made them. *Fill free places* puts computer players on places
