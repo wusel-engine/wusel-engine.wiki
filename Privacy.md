@@ -2,7 +2,8 @@
 
 Wusel Engine needs no account and collects nothing about you. Three
 things use the internet by themselves; each can be switched off, on the page of
-the first start and later under **Options → Advanced → General**.
+the first start and later under **Options → General**, some of them
+among its *Expert options*.
 
 ## Automatic updates (on by default)
 

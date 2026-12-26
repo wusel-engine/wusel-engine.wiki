@@ -16,15 +16,17 @@ The first start asks which interface you would like: **The original ones** (Vani
 with our main menu) or **Ours** (Recommended). You can change it at any time: the
 options begin with the preset that counts now. If you change a setting while a built-in
 preset is chosen, the engine makes a personal copy of it for you and switches to it; the
-built-in presets stay as they are. The page **Presets** (under *Advanced*) has all of
+built-in presets stay as they are. The page **Presets** (in the options, *All presets*) has all of
 them: copy, rename, compare, share and delete them there, give them a star, or put
 them into groups.
 
 ## The settings
 
-**Options** begins with the few that most people look for: language, picture, sound and
-controls. **Advanced** has all of them, one game at a time, in the categories below; type
-to **search** through everything. Select a setting to read what it does; a right click
+**Options** is one page. It begins with the preset; below are the few settings that most
+people look for, in groups: **General** (language, picture, sound, controls, the program), one
+for each game, and one for **new matches**. At the end of each group a line opens its
+**Expert options**: everything else, in the categories below. Type to **search** through
+everything. Select a setting to read what it does; a right click
 (or holding a finger on it) shows more details about it.
 
 - **General** — not part of a preset: language, full screen, volumes,
@@ -148,7 +150,7 @@ the statistics, savegames and replays.
 
 ## Numbers
 
-**Options → Advanced → All numbers** changes the numbers of a preset: what buildings cost,
+**Options**, the group of a game, *Expert options*, *All numbers* changes the numbers of a preset: what buildings cost,
 how long work takes, health and damage of soldiers, and more, for each game.
 Numbers that differ from the original are marked.
 

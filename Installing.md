@@ -110,7 +110,7 @@ Make a folder named `portable` beside the program (macOS: beside the app).
 From the next start everything is kept in it. Then you can put the whole
 folder on a stick and go on playing on another computer.
 
-To take along what you have already, let the options do it: *Advanced*, *General*,
+To take along what you have already, let the options do it: *General*, *Expert options*,
 *Keep everything beside the program*. That copies your things into the folder and
 starts the game again. What was in the usual place stays there.
 

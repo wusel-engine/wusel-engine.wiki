@@ -17,8 +17,8 @@ ALSA (PipeWire and PulseAudio provide it).
 network and allow UDP ports 47624–47632 in the firewall; or join by address
 (see [Network games](Multiplayer)).
 
-**A weak or virtual computer** — *Options → Advanced → For testing → Interface
-without the world* draws only the panels, lists and the small map of a match, not the land
+**A weak or virtual computer** — *Options → General → Expert options →
+Interface without the world* draws only the panels, lists and the small map of a match, not the land
 and what is on it. The match itself runs as always, also over the network, so
 you can follow it, give orders in the panels and let it run beside other things.
 Click the small map to choose a place, and switch the setting off again to look
@@ -44,8 +44,8 @@ program:
 `--debug` changes nothing in a network game whose host does not allow cheats.
 Where the host allows them, everybody sees **[DEBUG]** before your name.
 
-**It stutters, or two computers show different things** — *Options → Advanced
-→ For testing → Debug view* puts a page over the match: ticks and pictures per
+**It stutters, or two computers show different things** — *Options → General
+→ Program → Debug view* puts a page over the match: ticks and pictures per
 second and how long they take, the memory, how many settlers there are, the state of the
 random numbers, and every 500 ticks a checksum of the whole match, which must
 be the same on all computers of a network game. Below stands everything the

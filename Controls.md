@@ -5,7 +5,7 @@ button in all of them**: The Settlers I, II, III and IV and Widelands. That is
 how the presets Vanilla+ and Recommended begin. With **Vanilla** every game has
 the keys of its original.
 
-- The option is *Keys and buttons* (Options → Advanced → Interface): *Original* or *The
+- The option is *Keys and buttons* (Options → General → Controls): *Original* or *The
   same in every game*.
 - Every key can be changed under **Options → Controls**. *All games* changes it
   everywhere at once; the page of a game changes it only there.
