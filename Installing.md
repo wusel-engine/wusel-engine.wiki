@@ -7,16 +7,24 @@ Wusel Engine updates itself afterwards (you can turn that off, see
 
 ## Windows
 
-1. Download **`wusel-engine-…-setup.exe`** and start it.
-2. A small window shows three ways and the games it has found (Ubisoft Connect,
-   GOG, the usual folders). Press the large button:
+1. Download one of the two and start it:
+   - **`Wusel-Engine-Setup.exe`** (about 140 MB): everything is in it, it works
+     without the internet, too.
+   - **`Wusel-Engine-Online-Setup.exe`** (0.6 MB): fetches the newest one, checks
+     it and starts it. This small file is the same in every release.
+2. A small window shows the games it has found (Ubisoft Connect, GOG, the usual
+   folders) and two ways:
    - **Install**: for you, on this computer, with an entry in the start menu.
      No administrator is needed.
    - **Everything in one folder** (portable): your own copy, with the program,
      your settings, accounts and savegames together in a folder of your
      choice, for example on a stick. Nothing else on the computer is changed.
-   - **Only start it**: to try it out. Nothing is installed.
-3. *More* has the folder, the entry in the start menu, one on the desktop if you
+
+   *Only try it* below them starts the game without installing anything; when you
+   leave it, it asks whether you want to keep it.
+3. If there is a newer version than the one in the file, the setup says so and
+   takes that one (*More* → off, if you want this very one). *More* also has the
+   folder, the entry in the start menu, one on the desktop if you
    want it, and the language. If a game is missing,
    press it and choose its folder; that can wait until later, too
    (*Games and add-ons*).
@@ -39,14 +47,46 @@ first time, it asks once where it is to live, with the same three choices.
 
 For administrators, without a window:
 
-    wusel-engine-…-setup.exe --silent [--to <folder>] [--portable] [--no-menu] [--desktop]
+    wusel-engine-…-setup.exe --silent [--to <folder>] [--portable] [--no-menu] [--desktop] [--older]
     wusel-engine.exe --uninstall --silent [--all]
 
 (`--desktop` puts an entry on the desktop, too; over an older version the entries
-stay as they are. `--all` also deletes settings and savegames.)
+stay as they are. A newer version that is installed already stays, unless you say
+`--older`. `--all` also deletes settings and savegames.)
 
 `wusel-tool-…-windows.zip` is not needed to play: a small program for a terminal,
 for people who make maps (it is there for Linux, too).
+
+## Updates
+
+When the game starts, it looks for a newer version, for three seconds at most. If
+there is one, a page says what it brings, loads it and starts it; **Play now with …**
+on that page goes on with the version you have. Without the internet, or if anything goes wrong, the
+game simply starts. It never happens during a match, nor when you open a savegame, a replay
+or an invitation.
+
+A version that comes out while you are in the menu says so once: *Restart now* or
+*Later*.
+
+*Options → General → Automatic updates* has the other ways: load it beside
+the game and install it at the next start; only ask; off. With the Warpzone launcher the launcher does all this.
+
+### Test versions
+
+Beside the finished versions there are test versions now and then, for whoever likes to try new things early. They come sooner
+and more often, but only the most important things have been tested. You get them with *Options → General → Expert options → Which versions →
+Test versions, too*, for Windows, Linux and Android. Their numbers have one more part, for example 0.5.2814-17, and the
+page of an update says "Test version".
+
+- Your savegames are kept: every later version loads them.
+- With *Finished ones* again you keep the version you have until the next finished one is out. The game never goes back to
+  an older version by itself.
+- In a match everybody still needs the same rules; the game says if somebody has another version, as always.
+- Please tell us what is wrong: *Report a problem or an idea* in the menu says by itself which version you have.
+
+If you want to join a match and its host has another version, the game says which of the two is
+newer. It either updates itself and joins, or fetches the host's version beside
+yours for this one match.
 
 ## Linux and Steam Deck
 
