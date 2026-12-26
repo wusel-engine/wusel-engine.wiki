@@ -191,3 +191,6 @@ which building fits where. The Back button is Esc.
 
 Saving suggests a name (the map and the date); tap the name to type another
 one.
+
+In a match you play alone, **Alt+B** opens the bar of the time: see
+[Going back in a match](Trying-things).

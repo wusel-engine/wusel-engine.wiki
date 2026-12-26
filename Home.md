@@ -18,6 +18,7 @@ and handhelds.
 - [Network games](Multiplayer): local network, direct address, port forwarding
 - [Playing on Warpzone](Warpzone): online rooms, friends, cloud saves
 - [Controls](Controls): mouse and keyboard, controllers, touch, Steam Deck
+- [Going back in a match](Trying-things): back in time, and on from there another way
 - [Troubleshooting](Troubleshooting)
 - [Privacy](Privacy): what updates and crash reports send, and how to turn them off
 - [Reporting a bug](Reporting-bugs)

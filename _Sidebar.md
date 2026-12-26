@@ -10,6 +10,7 @@
 - [Network games](Multiplayer)
 - [Playing on Warpzone](Warpzone)
 - [Controls](Controls)
+- [Going back in a match](Trying-things)
 - [Troubleshooting](Troubleshooting)
 - [Privacy](Privacy)
 - [Reporting a bug](Reporting-bugs)
