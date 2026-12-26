@@ -60,3 +60,9 @@ The rough sketch has the same page, also with the number of times the finished l
 **Symmetry**, one of the first settings, opens a page with a small picture of each kind. There you also choose how
 many times the finished land is repeated side by side and below each other. All parts are exactly the same, so everybody has the same chances.
 Players and size are those of one part. Codes of older versions still make the same maps.
+
+For **The Settlers III and IV** the page begins with 1024 × 1024 points, eight players in two teams, no lakes or seas and
+many resources, mirrored on both diagonals: the two teams begin west and east, and whoever begins opposite you has
+the same land. In The Settlers IV a map can have up to 2048 × 2048 points. The former settings are the template
+*Balanced*; everything you change is there again the next time. A device with little memory begins with 512 × 512
+points and four players, and says so on the page.

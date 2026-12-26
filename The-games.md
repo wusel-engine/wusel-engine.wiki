@@ -32,7 +32,7 @@ You need the files of every game that takes part.
   Romans of IV can be chosen in Settlers III, the Egyptians, Asians, Amazons and
   Romans of III in Settlers IV. They live by the rules of the game they are guests in,
   with their own buildings, prices, drink, special fighter, war machine and spells.
-  Option *More tribes*, on in Recommended.
+  Option *More tribes*, on in Modern.
 - **The tribes of Widelands on maps of The Settlers II** and of Return to the
   Roots: choose *Whose tribes* before the match. With the graphics of Settlers II
   the land looks as its maker saw it, and the buildings are those of Settlers II
@@ -53,7 +53,7 @@ In Settlers III and IV you can say how much of a good shall lie in stock, on the
 of the goods in stock or in the window of the workshop (option *Target stocks*).
 Workshops pause while there is enough. This is off until you switch it on. The window of
 a workshop says how well it works, and why nobody works there (option *How well a
-workshop works*, on in Vanilla+ and Recommended).
+workshop works*, on in Classic and Modern).
 
 On maps of Settlers IV the tribes of Settlers III can build stone mines, and maps with
 too few stones get some in the mountains (option *Stone from the mountains*).
@@ -70,7 +70,7 @@ house and ends a road you are building.
 ## The Dark Tribe
 
 In Settlers IV the Dark Tribe can be chosen in free play and online (option *Play
-the Dark Tribe*, on in Recommended). It has no goods. Its mushroom farms on
+the Dark Tribe*, on in Modern). It has no goods. Its mushroom farms on
 dark land bring mana, mana pays for buildings and soldiers, the dark gardener
 spreads the dark land, and defeated enemies become slaves. Computer players can
 play it, too.
@@ -119,5 +119,17 @@ be [repeated side by side](Maps): 2 × 2 copies of a map for 4 have room for 16.
 
 ## Computer players
 
-There are several to choose from. The ones that cheat say so in the
-list. **Computer players** in the main menu opens an editor to build your own.
+There are several to choose from. The ones that cheat have a star in the list of players, and the page says what it
+means. **Computer players** in the main menu opens an editor to build your own.
+
+A new match has a computer player on **every free place**. *Computer players* near the top says how strong all of
+them are; whom you change at their place stays as you made them. *Fill free places* puts computer players on places
+you have opened, and in a room for others, where the places stay free.
+
+Unless you choose a tribe, chance does, **the same for both sides** (option of a match *Choice of tribes*: everybody
+for themselves, the same for allies or for all, each team every tribe, or by chance with equal sides). Other people
+always choose for themselves.
+
+In The Settlers IV easy, normal and hard computer players have soldiers of level 1, 2 and 3 and attack after 75, 60
+and 45 minutes at the earliest. Whoever provokes them is visited sooner. The former computer player is there as
+*as before*.

@@ -2,7 +2,7 @@
 
 What more than one game can do has **the same key, mouse button and controller
 button in all of them**: The Settlers I, II, III and IV and Widelands. That is
-how the presets Vanilla+ and Recommended begin. With **Vanilla** every game has
+how the presets Classic and Modern begin. With **Exactly as the original** every game has
 the keys of its original.
 
 - The option is *Keys and buttons* (Options → General → Controls): *Original* or *The
@@ -44,7 +44,7 @@ the keys of its original.
 | O / Shift+O | stop or start work here / in all buildings like this |
 
 W, A, S and D move the map with the option *Scroll with W, A, S and D* (on in
-Recommended). What these letters do otherwise is then done with Shift held.
+Modern). What these letters do otherwise is then done with Shift held.
 
 ### In several games
 
@@ -52,9 +52,10 @@ Recommended). What these letters do otherwise is then done with Shift held.
 |---|---|---|
 | Shift+F12 | settings of the program | I, II, III, IV |
 | Shift+F1 | [production chains](Settings-and-presets#production-chains) (with the keys of the originals in I and II: the ReadMe file) | all |
+| Shift+F8 | [statistics of the match](Settings-and-presets#statistics) | all |
 | M | minimap | I, II, III, Widelands |
 | Ctrl+L | quick load | I, II, IV, Widelands |
-| F1 | help, manual, encyclopedia | I, II, IV, Widelands |
+| F1 | help and feedback in one window: buttons, keys, goal, rules, numbers and messages, and the way to report something (without the option *Help during a match*: the manual or encyclopedia of the game) | all |
 | Shift+Enter | chat with allies | I, II, III, IV, Widelands |
 | Tab, while you write | whom the line is for: everybody, allies, one player | IV |
 | F4 | to the buttons of the panel and back | I, II, III |
@@ -129,7 +130,7 @@ lies in the folder of your game.
 ## Controllers (also Steam Deck)
 
 There are two ways to play with a controller, the same in all games (option
-*Controller made for strategy*, on in Vanilla+ and Recommended). All buttons can
+*Controller made for strategy*, on in Classic and Modern). All buttons can
 be changed under Options → Controls → Controller. The names here are those of an
 Xbox controller; LT and RT are the triggers, LB and RB the bumpers, View is the
 Back or Select button.

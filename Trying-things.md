@@ -1,7 +1,7 @@
 # Going back, and trying things out
 
 This works in a match that you play **alone** (also several people at one screen), in every game.
-The option is **Turn back a match** (Settings → everything); it is on in *Recommended*, off in *Vanilla* and *Vanilla+*.
+The option is **Turn back a match** (Options → everything); it is on in *Modern*, off in *Classic*.
 
 ## The bar of the time
 

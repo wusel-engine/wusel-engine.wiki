@@ -1,24 +1,71 @@
 # Settings and presets
 
 Wusel Engine plays the original games — and can do more. **Everything the
-original could not do is a setting of its own**, and three presets choose
+original could not do is a setting of its own**, and two presets choose
 them for you. Open **Options**.
 
 ## Presets
 
 | Preset | What it is for |
 |---|---|
-| **Vanilla** | As close to the original game as possible. Nothing the original could not do is switched on. |
-| **Vanilla+** | Feels the same, with obvious conveniences (a window of any size, the full-screen key, touch buttons) and repaired faults. |
-| **Recommended** (default) | A bit further: replays, split screen, shared tribes and co-op campaigns in network games, and more conveniences — but no changes to how the game plays. |
+| **Classic** | Feels the same, with obvious conveniences (a window of any size, the full-screen key, touch buttons) and repaired faults. |
+| **Modern** (default) | A bit further: replays, split screen, shared tribes and co-op campaigns in network games, and more conveniences — but no changes to how the game plays. |
 
-The first start asks which interface you would like: **The original ones** (Vanilla, only
-with our main menu) or **Ours** (Recommended). You can change it at any time: the
+**Exactly as the original**, with its mistakes and limits, is a switch among the *Expert options* of the
+group *General*: it chooses the preset **Vanilla**, and switched off, the preset from before comes back. A
+second switch does the same for the campaigns alone. *All presets* and its search find Vanilla, too.
+(Classic was called Vanilla+ and Modern was called Recommended before; files, texts and savegames of
+that time work as they are.)
+
+The first start asks which interface you would like: **as in the original**, **in the style of the
+game**, or **one interface for all games**. You can change it at any time: the
 options begin with the preset that counts now. If you change a setting while a built-in
 preset is chosen, the engine makes a personal copy of it for you and switches to it; the
 built-in presets stay as they are. The page **Presets** (in the options, *All presets*) has all of
 them: copy, rename, compare, share and delete them there, give them a star, or put
 them into groups.
+
+## Rules of a match
+
+A preset holds everything: menus, looks, handling and rules. The page of a match only looks at the
+**rules**. The first line there, **Rules**, says whose rules the match has:
+
+- **Modern**, **Classic** or one of your own presets, if all rules are as in it. Another
+  menu, look, volume or key does not count.
+- **Own rules** if something is different, with "Based on Modern: 3 changes" below it.
+
+Press the name to see every change, to go back to the preset, or to choose another one. Choosing here only
+changes the rules of matches. Your menu, its look and your handling stay as they are. The arrows go through
+the presets and back to your own rules without losing them.
+
+Peace time, the choice of tribes and how people begin stand beside the rules: they do not make them "own".
+
+Guests in a room read the same name in their language and can look at the changes. The page of a savegame
+says it, too.
+
+### The page of a match
+
+It begins with **Rules**, **Peace time** and **Choice of tribes**. Everything else is behind **More rules**:
+the goal, the goods at the start, the map several times, modes and all other rules. The words below that line
+say what is set there and not as usual. It stays open or shut as you left it.
+
+### Goals of a match (The Settlers III and IV)
+
+| Goal | How it is won |
+|---|---|
+| Defeat all opponents | The last team left wins. |
+| More land than all others | More than half of the land for 20 minutes without a break. |
+| Most land after a time | The most land when the time is up, or more than half of it for 20 minutes before that. |
+| Most goods in stock | The most points for goods in stock when the time is up. |
+| Most settlers | The most settlers and soldiers when the time is up. |
+| Last one with soldiers | Whoever loses the last tower has 10 minutes to take or build another one, as long as there are soldiers. |
+
+The search still finds the older names: Territorial Lord, Territorial Time, Collectors, Last one standing.
+
+### Transports (The Settlers IV)
+
+**Order of transports** is one setting with three choices: **Original**, **Transport+** (carriers do not jam on
+coal and other goods) and **Balanced**. Older presets and codes with the two former settings mean what they meant.
 
 ## The settings
 
@@ -69,16 +116,16 @@ except that signs which stay are a rule of the game.
 | Setting | What it shows | On in |
 |---|---|---|
 | **Numbers to keep an eye on** | idle settlers, soldiers, stocks of your choice and the time of the match; in The Settlers IV below the side panel where there is room, else in the upper right corner (see below) | none: switch it on |
-| **Panel and messages to the edge** (IV) | on high screens the side panel goes on down to the lower edge, and messages and chat use all of that edge | Vanilla+, Recommended |
-| **Messages and chat** (IV) | *With the time*: on solid ground, each line with the time of the match. *Apart*: a list of what waits for you, one of what is done, and the chat beside it (see below) | Vanilla+ (*With the time*), Recommended (*Apart*) |
-| **How well a workshop works** | "Efficiency: 60 %" in the window of a workshop, and why it stands still; point at it for details | Vanilla+, Recommended |
+| **Panel and messages to the edge** (IV) | on high screens the side panel goes on down to the lower edge, and messages and chat use all of that edge | Classic, Modern |
+| **Messages and chat** (IV) | *With the time*: on solid ground, each line with the time of the match. *Apart*: a list of what waits for you, one of what is done, and the chat beside it (see below) | Classic (*With the time*), Modern (*Apart*) |
+| **How well a workshop works** | "Efficiency: 60 %" in the window of a workshop, and why it stands still; point at it for details | Classic, Modern |
 | **More about your goods** (IV) | a page for every good: what is free, what was made and used, who takes it | none: switch it on |
-| **Signs over houses** | which of your houses stand still, and why, and towers without soldiers; or only what needs you | Recommended (*What needs you*) |
-| **Rings around spells, towers and soldiers** | what a spell reaches and how near the priest has to go for it, how far the bowmen of a selected tower shoot, the land a new tower takes; if you like, also how far the selected bowmen, war machines and warships shoot | Recommended (*Spells and towers*) |
+| **Signs over houses** | which of your houses stand still, and why, and towers without soldiers; or only what needs you | Modern (*What needs you*) |
+| **Rings around spells, towers and soldiers** | what a spell reaches and how near the priest has to go for it, how far the bowmen of a selected tower shoot, the land a new tower takes; if you like, also how far the selected bowmen, war machines and warships shoot | none: switch it on |
 | **Working area** (IV) | where the people of a building work: while you set the place, as in the original, or whenever the building is chosen | all (*While you set it*) |
-| **Attacks on the small map** | red rings where you are attacked, for half a minute | Vanilla+, Recommended |
-| **Soldiers by rank** (III) | click the strength on the page about soldiers: how many of each arm and rank, what a hit of theirs does abroad, their health | Vanilla+, Recommended |
-| **Signs of geologists stay** | the signs on the mountains stay until somebody builds there | Recommended |
+| **Attacks on the small map** | red rings where you are attacked, for half a minute | Classic, Modern |
+| **Soldiers by rank** (III) | click the strength on the page about soldiers: how many of each arm and rank, what a hit of theirs does abroad, their health | Classic, Modern |
+| **Signs of geologists stay** | the signs on the mountains stay until somebody builds there | Modern |
 | **Colours of building places** | the dots where a building fits, in clearer colours, or for people who do not see all colours | none |
 
 With signs or rings switched on, **Ctrl+K** shows all of them at once: every
@@ -114,6 +161,13 @@ what is still open and one of what is done. A message is done by itself when its
 reason is gone, by a click, or with the cross at its end. The same message from
 several places is one line, and each click goes to the next place. The chat
 stands beside the list, or behind a tab of its own on narrow screens.
+
+## Statistics
+
+After a match one page compares everybody: a table with settlers, soldiers, land, goods and more, and one of
+these numbers as a large curve. Point at the curve to read a moment. While a match runs, **Shift+F8** opens the
+same page, and so does a button in the game's menu. The numbers of others are shown only where the rules of the
+match allow it. The original pages with statistics stay as they are.
 
 ## Production chains
 
@@ -152,14 +206,15 @@ the statistics, savegames and replays.
 
 **Options**, the group of a game, *Expert options*, *All numbers* changes the numbers of a preset: what buildings cost,
 how long work takes, health and damage of soldiers, and more, for each game.
-Numbers that differ from the original are marked.
+Numbers that differ from the original are marked. The tribes stand side by side, a number can be typed, and every
+one of them is explained. **A balance of your own** leads there in four steps.
 
 ## Sharing
 
 A preset can be copied as a short text (it begins with `WuselPreset`) and
 sent to friends with *Share as text*; *Paste a text* on the **Presets** page adds it. Generated maps
 (`WuselMap…`) and computer players (`WuselAi…`) can be shared the same
-way. Texts from older versions stay valid.
+way. Texts from older versions stay valid; an older version cannot read the texts of a newer one.
 
 ## Network games
 

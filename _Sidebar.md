@@ -6,6 +6,7 @@
 - [Games and add-ons](Games-and-add-ons)
 - [The games](The-games)
 - [Maps](Maps)
+- [Maps for Settlers United](Maps-for-Settlers-United)
 - [Scripts and modes](Scripts)
 - [Scripts of computer players](Scripts-of-computer-players)
 - [Settings and presets](Settings-and-presets)

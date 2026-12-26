@@ -28,7 +28,13 @@ Wusel Engine updates itself afterwards (you can turn that off, see
    want it, and the language. If a game is missing,
    press it and choose its folder; that can wait until later, too
    (*Games and add-ons*).
-4. **Play now**.
+4. If it has found games, or settings and savegames of yours from before, it asks **what comes along**:
+   - **Your games**, as copies, each one whole. *Everything in one folder* has them ticked already, with
+     their sizes and the free space. With *Install* nothing has to be ticked: the games are read from
+     where they are. While they are being copied, *Go on without the rest* lets you play at once.
+   - ***Keep settings and savegames***. Switch it off to begin afresh. Nothing is deleted: what was in
+     the folder is put aside beside it, as `wusel-engine-old-<date>`.
+5. **Play now**.
 
 **"Windows protected your PC"**: Windows says this about every new program
 without a paid certificate, and ours has none. Click **More info**, then
@@ -165,8 +171,13 @@ From the next start everything is kept in it. Then you can put the whole
 folder on a stick and go on playing on another computer.
 
 To take along what you have already, let the options do it: *General*, *Expert options*,
-*Keep everything beside the program*. That copies your things into the folder and
-starts the game again. What was in the usual place stays there.
+*Where everything lies*, *Keep everything beside the program*. That copies your things into the
+folder, compares the copies and starts the game again. Then it asks once whether the old folder may
+go. Whatever is only there stays in any case.
+
+This does not work in a folder that you may not write to, such as `C:\Program
+Files`. With the Warpzone launcher, Warpzone looks after your account and
+savegames.
 
 Games in a folder `games` beside the program are found by themselves, also
 when the stick has another letter on the next computer:
@@ -175,7 +186,7 @@ when the stick has another letter on the next computer:
     Wusel Engine\portable\
     Wusel Engine\games\The Settlers III\
 
-**The games can come along, too.** *Games and add-ons → Copy the games* copies
+**The games can come along, too.** *Where everything lies → The games in one folder* copies
 what Wusel Engine needs of them into the folder `games`: you see how much it is
 and how much room there is, and choose which games. It can be stopped and goes on
 later. Your own folders are only read, never changed; *Delete the copies* on the
@@ -184,9 +195,27 @@ are read from where they are installed. (If the program is neither installed nor
 portable, the copies lie in `%LOCALAPPDATA%\wusel-engine\games`, on Linux in
 `~/.local/share/wusel-engine/games`.)
 
-It does not work in a folder that you may not write to, such as `C:\Program
-Files`. With the Warpzone launcher, Warpzone looks after your account and
-savegames.
+**A copy of the Gold Edition of The Settlers IV** lacks missions, maps, films and voices that only the
+History Edition has. If you own that one, too, and it is on this computer, the same page offers *Make the
+copy complete*: it adds them from your own files. Nothing that is there already is replaced.
+
+### Where everything lies
+
+*Options → General → Expert options → Where everything lies* (also a button on *Games and add-ons*)
+shows the folders of the program, your settings, savegames, replays, maps and copies of games, most of them
+with their size, and opens each of them.
+
+### Cleaning up
+
+*What can go?* on the same page lists copies of games, old versions of Wusel Engine, and settings and
+savegames that were put aside or that this program does not use, each with its size.
+
+- Nothing is ticked beforehand. Only what you tick goes, after a question, and then it is really gone: it
+  does not go to the recycle bin.
+- Savegames made with an old version stay when you delete that version.
+- The folders your games are installed in are never touched.
+- Your downloads are looked through only if you ask for it (*Look in my downloads, too*), and only for old
+  packages and versions of Wusel Engine.
 
 ### Twice on one computer
 

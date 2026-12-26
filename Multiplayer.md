@@ -44,7 +44,7 @@ local network and needs no port forwarding.
 ## Speed
 
 Everybody in a match has the same speed. The host can set it before the match, from 50 % to
-400 %: **Settings → Everything → Multiplayer → Speed with others**. If one machine is too slow
+400 %: **Options → Everything → Multiplayer → Speed with others**. If one machine is too slow
 for it, all wait for that one; the number in brackets beside the clock says what is reached.
 
 ## Playing on from a replay
