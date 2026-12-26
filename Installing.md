@@ -64,6 +64,20 @@ choose *Games → Add a Non-Steam Game to My Library…* and pick
 `wusel-engine`. In Gaming Mode it starts in full screen; the controls are
 on the [Controls](Controls) page.
 
+### One file: the AppImage
+
+1. Download `wusel-engine-…-x86_64.AppImage` and put it where it is to stay, for example into `~/Games`.
+2. Allow it to be started: right-click it, *Properties*, *Executable as Program* (GNOME) or *Is executable* (KDE); in a terminal
+   `chmod +x wusel-engine-…-x86_64.AppImage`.
+3. Start it. The first page proposes to keep it up to date and to put it into the start menu; both can be changed later in the *Options*, *General* (*Automatic updates*, and under *Expert options* *In the start menu*; the search finds them, too).
+
+An update takes the place of the file, under the name you have given it. If you move the file, start it once from the new place: the start menu follows.
+Tools such as Gear Lever, AppImageLauncher and AppImageUpdate know the file, too; when one of them has made an entry for the menu, ours stays away.
+
+To keep everything beside it, for example on a stick, make a folder `portable` beside the file.
+
+To remove it, switch *In the start menu* off in the options and delete the file. Your savegames are in `~/.local/share/wusel-engine`.
+
 ## macOS
 
 1. Download `wusel-engine-…-macos-universal.zip` (for Apple Silicon and

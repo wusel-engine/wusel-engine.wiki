@@ -33,6 +33,17 @@ are teams of their copy.
 
 ## Editor
 
+It opens and saves maps of all games: The Settlers I to IV and Widelands.
+
+- **Choose** is the tool at the beginning: a click shows what is there (ground, height, plants, ore, people, buildings, whose land)
+  and lets you change it. Click the same place once more to get to what else is there. Nothing changes until you do.
+- The held right button moves the map, the wheel zooms, a right click or Escape puts a tool away. Whoever prefers the old way finds it
+  in the options (search for "editor").
+- **Buildings** of The Settlers III and IV follow the rules of a match: a guard house brings its soldier and its land, other houses
+  need land of their own, mines a mountain, ports a shore. If something cannot stand there, the editor says why.
+- Every step can be taken back. Whoever saves for the original game is told what its format cannot hold.
+- Your maps are in the list under **Free play**, with picture, description and players.
+
 The **Mirror** button opens a page with a small picture of every symmetry: what is painted at the mark appears at
 all the others. The map must have the right shape for some of them; the page says which ones and why.
 
